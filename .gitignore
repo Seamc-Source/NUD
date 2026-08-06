@@ -1,0 +1,24 @@
+# Python 编译
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 用户数据和项目
+项目/
+*.und
+.nud_points
+.nud_pinned.txt
+*.nud_points
+
+# 打包产物（不要上传 exe）
+nudbuild*/
+nudbuild2*/
+exetest/
+NUD.spec
+*.zip
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
